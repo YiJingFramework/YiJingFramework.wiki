@@ -2,20 +2,28 @@ Welcome to the [YiJingFramework](https://github.com/YiJingFramework/YiJingFramew
 
 ---
 
-YiJingFramework 包含了一系列与易学相关的包，意在能更方便地使用 C# 编写易学相关的程序。
+YiJingFramework 提供了一系列与易学相关的包，从而使开发者们能使用 C# 等语言更方便地编写易学相关程序。其中包括：
 
-所有由 YiJingFramework 提供的包都可以在 [nuget.org](https://www.nuget.org/profiles/YiJingFramework) 上找到。
+- [PrimitiveTypes](https://github.com/YiJingFramework/PrimitiveTypes/wiki)
+- [PrimitiveTypes.GuaWithFixedCount](https://github.com/YiJingFramework/PrimitiveTypes.GuaWithFixedCount/wiki)
+- [EntityRelations](https://github.com/YiJingFramework/EntityRelations/wiki)
+- [Annotating](https://github.com/YiJingFramework/Annotating/wiki)
+- [Annotating.Zhouyi](https://github.com/YiJingFramework/Annotating.Zhouyi/wiki)
 
-如果您有什么新的主意或者需要，可以在 [Issues](https://github.com/YiJingFramework/YiJingFramework/issues) 中联系我们。我们会认真对待任何人提出的任何问题，请您不必拘束。
+以上所有的包都可以在 [nuget.org](https://www.nuget.org/profiles/YiJingFramework) 上找到。如果您有什么新的想法或建议，可以在 [Issues](https://github.com/YiJingFramework/YiJingFramework/issues) 中联系我们。
 
-同时，我们也非常欢迎第三方包的加入。您可以在[这里](./Third-Party-Packages)找到一些非 YiJingFramework 提供的优秀的相关包。
+此外，您可以在[这里](./Recommended-Packages)找到一些非 YiJingFramework 提供的的易学相关包。在一些场景下，它们可能会非常有帮助。
 
 ---
 
-YiJingFramework includes a series of packages related to Yi, which is aimed at making it easier to write related C# programs.
+YiJingFramework is aimed at making it easier for developers to write Yi related programs with C# or other languages by providing a series of packages, which includes:
 
-All the packages provided by YiJingFramework could be found at [nuget.org](https://www.nuget.org/profiles/YiJingFramework).
+- [PrimitiveTypes](https://github.com/YiJingFramework/PrimitiveTypes/wiki)
+- [PrimitiveTypes.GuaWithFixedCount](https://github.com/YiJingFramework/PrimitiveTypes.GuaWithFixedCount/wiki)
+- [EntityRelations](https://github.com/YiJingFramework/EntityRelations/wiki)
+- [Annotating](https://github.com/YiJingFramework/Annotating/wiki)
+- [Annotating.Zhouyi](https://github.com/YiJingFramework/Annotating.Zhouyi/wiki)
 
-If you have any new ideas or requirements, feel free to contact us in [Issues](https://github.com/YiJingFramework/YiJingFramework/issues).
+All the above packages could be found at [nuget.org](https://www.nuget.org/profiles/YiJingFramework). If there are any new ideas or advices, feel free to contact us in the [Issues](https://github.com/YiJingFramework/YiJingFramework/issues).
 
-Meanwhile, we will be glad to see some third-party packages to join us. [Here](./Third-Party-Packages) you can find some excellent related packages that are not provided by YiJingFramework.
+Meanwhile, [here](./Related-Packages) you can find some related packages that are not provided by YiJingFramework, which might be very helpful in some cases.
