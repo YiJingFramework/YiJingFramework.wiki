@@ -1,2 +1,2 @@
-- [YiJingFramework](./Home)
-    - [Related Packages](./Related-Packages)
+- [Home](./Home)
+- [Related Packages](./Related-Packages)
