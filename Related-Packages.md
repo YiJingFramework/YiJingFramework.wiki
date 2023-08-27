@@ -4,6 +4,3 @@
 
 Here we will list some useful related packages which are not provided by YiJingFramework. If you have made a related package and want it to be listed here, please contact us in the [Issues](https://github.com/YiJingFramework/YiJingFramework/issues).
 
-## L
-
-- [LunarCsharpYiJingFrameworkExtensions](https://www.nuget.org/packages/LunarCsharpYiJingFrameworkExtensions/)
