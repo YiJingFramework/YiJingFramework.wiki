@@ -1,8 +1,8 @@
 # Contents
 
-## Main Pages
+- [Home](./)
 
-- [Home](./Home)
+## Main Pages
 
 ## Additional Pages
 
