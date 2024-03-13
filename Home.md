@@ -1,1 +1,1 @@
-Our documentation has now been moved here: [https://yjfwk.yueyinqiu.top/](https://yjfwk.yueyinqiu.top/)
+Our document has now been moved to: [https://yjfwk.yueyinqiu.top/](https://yjfwk.yueyinqiu.top/)
